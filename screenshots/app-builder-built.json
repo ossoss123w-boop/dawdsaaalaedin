@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Bloqueado",
+      "hasCanvas": false,
+      "bodyTextLen": 10793,
+      "bodyTextHash": "6037a5b8cab48e8a7af1fcbc2b238977007b8b414e444c3a0eee109117552926",
+      "bodyTextPrefix": "Bloqueado ARCHIVO PERMANENTE Las dos Nora + Jordi Alaedine + Mar",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Bloqueado",
+      "hasCanvas": false,
+      "bodyTextLen": 11241,
+      "bodyTextHash": "5138909c581d168e338fb4c0c8ea3a502bb089b0da7fa05cb1132bf24c91eab9",
+      "bodyTextPrefix": "Bloqueado ARCHIVO PERMANENTE Las dos Nora + Jordi Alaedine + Mar",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
